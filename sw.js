@@ -1,5 +1,5 @@
 // 한 번 열면 인터넷 없이도 열리도록 파일을 저장해 두는 서비스 워커
-const CACHE = 'eng-sea-v3';
+const CACHE = 'eng-sea-v4';
 const CACHE_PREFIX = 'eng-sea-';
 const FILES = [
   './', 'index.html', 'manifest.json', 'css/style.css', 'fonts/Jua.woff2', 'libs/confetti.js',
@@ -11,7 +11,7 @@ const FILES = [
   'images/butterfly.webp',
   'images/cow.webp', 'images/crab.webp',
   'images/dolphin.webp', 'images/dragon.webp',
-  'images/duck.webp', 'images/elephant.webp', 'images/fish.webp', 'images/flamingo.webp',
+  'images/duck.webp', 'images/elephant.webp', 'images/rabbit-sleepy.webp', 'images/fish.webp', 'images/flamingo.webp',
   'images/giraffe.webp', 'images/girl.webp',
  
   'images/jellyfish.webp', 'images/ladybug.webp',
